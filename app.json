@@ -1,5 +1,29 @@
 {
   "name": "Composer",
-  "svgContent": "<path d=\"M9 18V5l12-2v13\"></path><circle cx=\"6\" cy=\"18\" r=\"3\"></circle><circle cx=\"18\" cy=\"16\" r=\"3\"></circle><line x1=\"3\" y1=\"7\" x2=\"21\" y2=\"5\"></line><line x1=\"3\" y1=\"11\" x2=\"21\" y2=\"9\"></line><line x1=\"3\" y1=\"15\" x2=\"21\" y2=\"13\"></line>"
+  "svgContent": "<path d=\"M9 18V5l12-2v13\"></path><circle cx=\"6\" cy=\"18\" r=\"3\"></circle><circle cx=\"18\" cy=\"16\" r=\"3\"></circle><line x1=\"3\" y1=\"7\" x2=\"21\" y2=\"5\"></line><line x1=\"3\" y1=\"11\" x2=\"21\" y2=\"9\"></line><line x1=\"3\" y1=\"15\" x2=\"21\" y2=\"13\"></line>",
+  "files":[
+	"index.vue",
+	"lib/composer/generator/default.js",
+	"lib/composer/generator/index.js",
+	"lib/composer/generator/version1.js",
+	"lib/composer/generator/version2.js",
+	"lib/composer/microphone_control.js",
+	"lib/composer/play/index.js",
+	"lib/composer/synth/effects.js",
+	"lib/composer/synth/harpsichord.js",
+	"lib/composer/synth/organ.js",
+	"lib/composer/synth/pluck.js",
+	"lib/composer/synth/vangelis.js",
+	"lib/composer/vexflow/beamGroup.js",
+	"lib/composer/vexflow/constants.js",
+	"lib/composer/vexflow/DefaultLayoutManager.js",
+	"lib/composer/vexflow/EasyScore.js",
+	"lib/composer/vexflow/Factory.js",
+	"lib/composer/vexflow/index.js",
+	"lib/composer/vexflow/LayoutManager.js",
+	"lib/composer/vexflow/svgBuilder.js",
+	"lib/composer/vexflow/System.js",
+	"lib/keyboard/index.js"
+  ]
 }
 
